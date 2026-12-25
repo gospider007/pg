@@ -8,7 +8,7 @@ require (
 	github.com/gospider007/gson v0.0.0-20261223055708-73a1c7aa356d
 	github.com/gospider007/re v0.0.0-20260824054539-32823144d328
 	github.com/gospider007/thread v0.0.0-20260824054620-3919072a5afb
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.0
 )
 
 require (
@@ -29,7 +29,7 @@ require (
 	github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee // indirect
 	github.com/tidwall/gjson v1.22.1 // indirect
 	github.com/tidwall/match v1.2.2 // indirect
-	github.com/tidwall/pretty v1.3.2 // indirect
+	github.com/tidwall/pretty v1.4.0 // indirect
 	github.com/tidwall/sjson v1.2.12 // indirect
 	github.com/zeebo/xxh3 v1.2.1 // indirect
 	go.mongodb.org/mongo-driver/v2 v2.11.0 // indirect
