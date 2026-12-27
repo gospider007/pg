@@ -8,7 +8,7 @@ require (
 	github.com/gospider007/gson v0.0.0-20261226003701-75dfd84d38fb
 	github.com/gospider007/re v0.0.0-20260824054539-32823144d328
 	github.com/gospider007/thread v0.0.0-20260824054620-3919072a5afb
-	github.com/jackc/pgx/v5 v5.14.0
+	github.com/jackc/pgx/v5 v5.14.1
 )
 
 require (
